@@ -29,3 +29,11 @@ There are two possible ways to set up your application. The first one is to add 
     "mapTilerKey": "<Your-Map-Tiler-Key>" // Only needed for MapTiler Cloud
 }
 ```
+
+Ensure that all of your keys that you want to use are also registered with the TrufiConfiguration Object. For example, if you want to use the MapTiler Cloud, you will need to execute the following in the main.dart.
+
+```dart
+  TrufiConfiguration().map.mapTilerKey = globalCfg.get("mapTilerKey");
+```
+
+Now, if you open your application, you should see the Map from OpenStreetView, and the application should work properly.
