@@ -8,7 +8,7 @@ The Trufi Core is an Open Source Public Transport Application created and mainta
 There are two possible ways to set up your application. The first one is to add an app_config.json file into your assets/cfg folder. Here are a lot of relevant Links and Information included. The other way is the `TrufiConfiguration` singleton. It is used in the example to overwrite specific values.
 
 ### Example app_config.json
-```json
+```js
 {
     "emailFeedback": "feedback@trufi.app",
     "emailInfo": "info@trufi.app",
@@ -21,9 +21,11 @@ There are two possible ways to set up your application. The first one is to add 
     "urlTwitter": "https://twitter.com/TrufiAssoc",
     "urlInstagram": "https://www.instagram.com/trufi.app",
     "urlShare": "https://appurl.io/BOPP7QnKX",
-    "urlTilesStreetsEndpoint": "https://api.maptiler.com/maps/streets", // Replace by your own maptiler server URL
-    "urlTilesSatelliteEndpoint": "https://api.maptiler.com/maps/hybrid", // Replace by your own maptiler server URL
-    "urlTilesTerrainEndpoint": "https://api.maptiler.com/maps/topo", // Replace by your own maptiler server URL
-    "mapTilerKey": "<Your-Map-Tiler-Key>" // Only needed for Cloud application
+
+    // Replace by your own maptiler server URL
+    "urlTilesStreetsEndpoint": "https://api.maptiler.com/maps/streets", 
+    "urlTilesSatelliteEndpoint": "https://api.maptiler.com/maps/hybrid",
+    "urlTilesTerrainEndpoint": "https://api.maptiler.com/maps/topo",
+    "mapTilerKey": "<Your-Map-Tiler-Key>" // Only needed for MapTiler Cloud
 }
 ```
