@@ -21,9 +21,9 @@ There are two possible ways to set up your application. The first one is to add 
     "urlTwitter": "https://twitter.com/TrufiAssoc",
     "urlInstagram": "https://www.instagram.com/trufi.app",
     "urlShare": "https://appurl.io/BOPP7QnKX",
-    "urlTilesStreetsEndpoint": "https://api.maptiler.com/maps/streets",
-    "urlTilesSatelliteEndpoint": "https://api.maptiler.com/maps/hybrid",
-    "urlTilesTerrainEndpoint": "https://api.maptiler.com/maps/topo",
-    "mapTilerKey": "<Your-Map-Tiler-Key>"
+    "urlTilesStreetsEndpoint": "https://api.maptiler.com/maps/streets", // Replace by your own maptiler server URL
+    "urlTilesSatelliteEndpoint": "https://api.maptiler.com/maps/hybrid", // Replace by your own maptiler server URL
+    "urlTilesTerrainEndpoint": "https://api.maptiler.com/maps/topo", // Replace by your own maptiler server URL
+    "mapTilerKey": "<Your-Map-Tiler-Key>" // Only needed for Cloud application
 }
 ```
