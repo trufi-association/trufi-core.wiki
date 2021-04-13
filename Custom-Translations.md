@@ -21,5 +21,7 @@ void setupTrotroTranslations(TrufiConfiguration config) {
 ## Fallback Strategy
 There is always a fallback strategy. That being said, it means that if you have set your application with a Locale with language Key and Country Key and it cannot find the CountryKey, it will fall back to the Language Key only version. If this one does not exist, it will fall back to the Trufi App default translation.
 
+`customTranslation with Language and Country Key > customTranslation with LanguageKey > Trufi Core Default Translation`
+
 ## Contribute
 If you need more specific overwrites, feel free to create an issue [here](https://github.com/trufi-association/trufi-core/issues). Or clone the Trufi Core Repository to change the translations directly.
