@@ -1,4 +1,3 @@
-# Synchronize Translations from Lokalise
 In order to keep translations as easy as possible, we rely on a third-party tool called Lokalise. Feel free to contact one of the [Contributers]() to receive access to it.
 
 There you can enter your translations for the Trufi-Core after you have done that you will need to create a new PR to merge the new translations into the main branch.
