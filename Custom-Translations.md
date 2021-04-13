@@ -9,8 +9,10 @@ If you need more specific overwrites feel free to create an issue [here](https:/
 void setupTrotroTranslations(TrufiConfiguration config) {
   config.customTranslations
     ..title = {
+      // LangKey is possible
       Locale("de"): "Trotro App",
-      Locale("en"): "Trotro App",
+      // LangKey and CountryKey is possible
+      Locale("en", "US"): "Trotro App",
       Locale("es"): "Trotro App",
       Locale("fr"): "Trotro App",
       Locale("it"): "Trotro App",
@@ -18,3 +20,5 @@ void setupTrotroTranslations(TrufiConfiguration config) {
     };
 }
 ```
+## Fallback Strategy
+There is always a fallback strategy, that being said it means that if you have set your application with a Locale with language Key and Country Key and it cannot find the CountryKey it will fallback to the Language Key only version. If this one does not exist it will fall back to the Trufi App default translation.
