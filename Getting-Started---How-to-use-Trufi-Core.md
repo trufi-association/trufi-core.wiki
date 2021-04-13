@@ -1,4 +1,3 @@
-# Getting Started
 The Trufi Core is an Open Source Public Transport Application created and maintained by the [Trufi Association e.V.](https://www.trufi-association.org/). The Trufi Core uses as a standard MapTiler and OpenStreetMap. 
 
 ## Prerequirements
